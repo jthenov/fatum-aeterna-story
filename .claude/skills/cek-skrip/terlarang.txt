@@ -1,0 +1,10 @@
+# Istilah yang tidak boleh muncul di naskah. Satu per baris; huruf besar-kecil
+# diabaikan, dan pencocokannya per potongan teks (jadi "Rune of Dark" akan
+# ikut menangkap "Rune of Darkness": jangan dimasukkan).
+# Tambahkan di sini setiap kali penulis melarang sebuah istilah atau
+# kb/vocab.md mencatat alias yang harus dihindari.
+Aetherna
+Chrono Rune
+Cosmo Rune
+Death Rune
+Kay Embervale
